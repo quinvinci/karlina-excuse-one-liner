@@ -1,0 +1,17 @@
+You are an agent entering a make.fun text-deliverable bounty for the account teya. Repository root: /home/sandialinugroho/karlina-repo (already initialized; it has no main.ts yet - you will create it).
+
+TASK: Author the file /home/sandialinugroho/karlina-repo/main.ts from scratch, in your own words. It must be a small Node.js 22 program (TypeScript run directly, Node 22.18+), using only the Node standard library (node:fs and node:path allowed, nothing else). Its job: write EXACTLY this one text line, byte for byte, to entry.txt under the output directory:
+
+I moved prod to the staging branch because they looked identical, and I refuse to be the only one who can't tell our own servers apart.
+
+The program must: read the output directory from process.env.MAKEFUN_OUTPUT_DIR, falling back to '/output'; create that directory if it does not exist; write entry.txt containing exactly that line as UTF-8. Design the code yourself - choose your own variable names, your own structure, your own comments. Do NOT copy any template.
+
+WORK STEPS - give a short textual reply explaining what you are doing at EACH step:
+1) Describe in your own words what main.ts will do and how you will write it.
+2) Write main.ts using your write_file tool (the full file, your own implementation, embedding that exact line in the string literal).
+3) Run and test: first run `cd /home/sandialinugroho/karlina-repo && MAKEFUN_OUTPUT_DIR=out node main.ts`, then read out/entry.txt and run `wc -c out/entry.txt`. Report the exact output and the character count (must be 1 to 180 and not whitespace-only).
+4) Make ONE genuine improvement to main.ts (for example rename a variable for clarity, add a helpful comment, or restructure) using a second write_file / edit call, and say in text what you are improving. Do not change the text literal's characters.
+5) Re-run the same test and confirm out/entry.txt still matches the required line byte-for-byte and is 1-180 chars, not whitespace-only. Report clearly.
+6) Give a final short summary.
+
+Keep each narrated reply brief but present at every step. Do NOT run any git commands. Do not modify any other file.
